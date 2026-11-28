@@ -14,13 +14,12 @@ console.log(
     gradient.rainbow(
         figlet.textSync("QUIZMASTER", {
             font:"3D-ASCII",
-            horizontalLayout: "fitted"
-        })
+            horizontalLayout: "fitted"})
     )
 );
 
 console.log(
-    gradient.pastel("\n       THE TERMINAL QUIZ CHALLENGE")
+    gradient.pastel("\n  THE TERMINAL QUIZ CHALLENGE  ")
 );
 
 console.log(
@@ -85,8 +84,8 @@ async function runQuiz() {
     const percentage = (score / questions.length) * 100;
 
     console.log(chalk.cyan.bold("\n=============================="));
-    console.log(chalk.yellow.bold("         QUIZ RESULT"));
-    console.log(chalk.cyan.bold("=============================="));
+    console.log(chalk.yellow.bold("         QUIZ RESULT          "));
+    console.log(chalk.cyan.bold("================================"));
 
     console.log(chalk.white(`Player: ${playerName}`));
     console.log(chalk.white(`Score: ${score}/${questions.length}`));
@@ -102,7 +101,7 @@ async function runQuiz() {
         console.log(chalk.red.bold("\nKeep learning! you're in middle"));
     }else if(score>=2){
 
-    console.log(chalk.cyan("\nneed improvement!\n"));
+    console.log(chalk.cyan("\n need improvement! \n"));
     }
     else{
         console.log("Worst performance skill issue")

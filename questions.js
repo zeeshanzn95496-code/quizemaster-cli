@@ -51,13 +51,23 @@ export const questions = [
       {
         question: "Who made c++ language?",
         choices: [
-            { name: "me", value: "me" },
-            { name: "atharva sharma", value: "atharva sharma" },
-            { name: "uzaif", value: "uzaif" },
-            { name: "rehan", value: "rehan"}
+            { name: "bjarne stroustrup", value: "bjarne stroustrup" },
+            { name: "dennis ritchie", value: "dennis ritchie" },
+            { name: "guido van rossum", value: "guido van rossum" },
+            { name: "adolf ", value: "adolf"}
         ],
-        answer: "me",
-        specialMessage:"bro thinks he created C++! damn! what a confidence",
-        wrongMessage:"you know that life is unfair the correct answer is me "
+        answer: "bjarne stroustrup",
+        specialMessage:" damn! ",
+        wrongMessage:"wrong!!\n the correct answer is bjarne stroustrup"
+    },
+    {
+        question:"whow made rust language?",
+        choices:[
+            {name:"Rasmus Lerdorf",value:"Rasmus Lerdorf"},
+            {name:"Graydon Hoare",value:"Graydon Hoare"},
+            {name:"Anders Hejlsberg",value:"Anders Hejlsberg"},
+            {name:"James Gosling",value:"James Gosling"}
+        ],
+        answer:"graydon hoare",
     }
 ];
