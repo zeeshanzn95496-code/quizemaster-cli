@@ -92,19 +92,22 @@ async function runQuiz() {
     console.log(chalk.white(`Percentage: ${percentage}%`));
 
     // Winner announcement
-    if (score >= 4) {
+    if (score >= 6) {
 
         console.log(chalk.bgGreen.bold("\n CONGRATULATIONS! YOU ARE THE WINNER!"));
 
-    } else if(score>=3) {
+    } else if(score>=5) {
 
         console.log(chalk.red.bold("\nKeep learning! you're in middle"));
-    }else if(score>=2){
+    }else if(score>=3){
 
-    console.log(chalk.cyan("\n need improvement! \n"));
+    console.log(chalk.cyan("\n not soo bad \n"));
+    }
+    else if (score>=2){
+        console.log("bad performance ")
     }
     else{
-        console.log("Worst performance ")
+        console.log("worst performance")
     }
     console.log(gradient.rainbow("Thanks for playing best of luck for your future<3"))
 }
