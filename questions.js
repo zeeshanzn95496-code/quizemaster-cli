@@ -1,6 +1,6 @@
 export const questions = [
     {
-        question: "Which language runs in Node.js?",
+        question: "1/7 Which language runs in Node.js?",
         choices: [
             { name: "Python", value: "python" },
             { name: "JavaScript", value: "javascript" },
@@ -10,7 +10,7 @@ export const questions = [
     },
 
     {
-        question: "Which keyword declares a variable that can be reassigned?",
+        question: "2/7 Which keyword declares a variable that can be reassigned?",
         choices: [
             { name: "const", value: "const" },
             { name: "let", value: "let" },
@@ -20,7 +20,7 @@ export const questions = [
     },
 
     {
-        question: "Which method adds an element to the end of an array?",
+        question: "3/7 Which method adds an element to the end of an array?",
         choices: [
             { name: "push()", value: "push" },
             { name: "pop()", value: "pop" },
@@ -30,7 +30,7 @@ export const questions = [
     },
 
     {
-        question: "Which symbol is used for strict equality in JavaScript?",
+        question: "4/7 Which symbol is used for strict equality in JavaScript?",
         choices: [
             { name: "=", value: "=" },
             { name: "==", value: "==" },
@@ -40,7 +40,7 @@ export const questions = [
     },
 
     {
-        question: "What does HTML stand for?",
+        question: "5/7 What does HTML stand for?",
         choices: [
             { name: "HyperText Markup Language", value: "html" },
             { name: "HighText Machine Language", value: "hightext" },
@@ -49,7 +49,7 @@ export const questions = [
         answer: "html"
     },
       {
-        question: "Who made c++ language?",
+        question: "6/7 Who made c++ language?",
         choices: [
             { name: "bjarne stroustrup", value: "bjarne stroustrup" },
             { name: "dennis ritchie", value: "dennis ritchie" },
@@ -61,7 +61,7 @@ export const questions = [
         wrongMessage:"wrong!!\n the correct answer is bjarne stroustrup"
     },
     {
-        question:"whow made rust language?",
+        question:"7/7whow made rust language?",
         choices:[
             {name:"Rasmus Lerdorf",value:"Rasmus Lerdorf"},
             {name:"Graydon Hoare",value:"Graydon Hoare"},

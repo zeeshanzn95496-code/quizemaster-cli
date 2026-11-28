@@ -45,7 +45,7 @@ async function runQuiz() {
     });
 
     console.log(chalk.green(`\nWelcome ${playerName}!`));
-    console.log(chalk.white("Answer all 5 questions.\n"));
+    console.log(chalk.white("Answer all 6 questions.\n"));
 
     // Score variable
     let score = 0;
@@ -64,14 +64,14 @@ async function runQuiz() {
         if (userAnswer === currentQuestion.answer) {
 
             score++;
-            console.log(chalk.green("✔ Correct Answer!"));
+            console.log(chalk.green(" Correct Answer!"));
             if (currentQuestion.specialMessage) {
                 console.log(chalk.magenta.bold(currentQuestion.specialMessage));
             }
 
         } else {
 
-            console.log(chalk.red("✘ Wrong Answer!"));
+            console.log(chalk.red(" Wrong Answer!"));
             if (currentQuestion.wrongMessage) {
                 console.log(chalk.yellow.bold(currentQuestion.wrongMessage));
             }
@@ -94,7 +94,7 @@ async function runQuiz() {
     // Winner announcement
     if (score >= 4) {
 
-        console.log(chalk.bgGreen.bold("\n🏆 CONGRATULATIONS! YOU ARE THE WINNER!"));
+        console.log(chalk.bgGreen.bold("\n CONGRATULATIONS! YOU ARE THE WINNER!"));
 
     } else if(score>=3) {
 
@@ -104,7 +104,7 @@ async function runQuiz() {
     console.log(chalk.cyan("\n need improvement! \n"));
     }
     else{
-        console.log("Worst performance skill issue")
+        console.log("Worst performance ")
     }
     console.log(gradient.rainbow("Thanks for playing best of luck for your future<3"))
 }
