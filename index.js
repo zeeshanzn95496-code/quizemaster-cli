@@ -45,7 +45,7 @@ async function runQuiz() {
     });
 
     console.log(chalk.green(`\nWelcome ${playerName}!`));
-    console.log(chalk.white("Answer all 7 questions.\n"));
+    console.log(chalk.white(`Answer all ${questions.length} questions.\n`));
 
     // Score variable
     let score = 0;
@@ -92,22 +92,22 @@ async function runQuiz() {
     console.log(chalk.white(`Percentage: ${percentage}%`));
 
     // Winner announcement
-    if (score >= 6) {
+    if (score >= 8) {
 
         console.log(chalk.bgGreen.bold("\n CONGRATULATIONS! YOU ARE THE WINNER!"));
 
-    } else if(score>=5) {
+    } else if (score >= 6) {
 
-        console.log(chalk.red.bold("\nKeep learning! you're in middle"));
-    }else if(score>=3){
+        console.log(chalk.green.bold("\n Good job! You did well!"));
+    } else if (score >= 4) {
 
-    console.log(chalk.cyan("\n not soo bad \n"));
-    }
-    else if (score>=2){
-        console.log("bad performance ")
-    }
-    else{
-        console.log("worst performance")
+        console.log(chalk.cyan("\n Not bad, keep learning!"));
+    } else if (score >= 2) {
+
+        console.log(chalk.yellow.bold("\n Bad performance"));
+    } else {
+
+        console.log(chalk.red.bold("\n Worst performance"));
     }
     console.log(gradient.rainbow("Thanks for playing best of luck for your future<3"))
 }
