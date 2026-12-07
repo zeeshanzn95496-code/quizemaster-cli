@@ -45,7 +45,7 @@ async function runQuiz() {
     });
 
     console.log(chalk.green(`\nWelcome ${playerName}!`));
-    console.log(chalk.white("Answer all 6 questions.\n"));
+    console.log(chalk.white("Answer all 7 questions.\n"));
 
     // Score variable
     let score = 0;
