@@ -1,6 +1,7 @@
 export const questions = [
     {
         question: "1/10 Which language runs in Node.js?",
+        difficulty: "easy",
         choices: [
             { name: "Python", value: "python" },
             { name: "JavaScript", value: "javascript" },
@@ -11,6 +12,7 @@ export const questions = [
 
     {
         question: "2/10 Which keyword declares a variable that can be reassigned?",
+        difficulty: "easy",
         choices: [
             { name: "const", value: "const" },
             { name: "let", value: "let" },
@@ -21,6 +23,7 @@ export const questions = [
 
     {
         question: "3/10 Which method adds an element to the end of an array?",
+        difficulty: "easy",
         choices: [
             { name: "push()", value: "push" },
             { name: "pop()", value: "pop" },
@@ -41,6 +44,7 @@ export const questions = [
 
     {
         question: "5/10 What does HTML stand for?",
+        difficulty: "easy",
         choices: [
             { name: "HyperText Markup Language", value: "html" },
             { name: "HighText Machine Language", value: "hightext" },

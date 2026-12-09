@@ -44,16 +44,30 @@ async function runQuiz() {
         message: 'Enter your name:'
     });
 
+    // Get quiz mode
+    const mode = await select({
+        message: 'Select quiz mode:',
+        choices: [
+            { name: 'Easy Mode (easy questions only)', value: 'easy' },
+            { name: 'Normal Mode (all questions)', value: 'normal' }
+        ]
+    });
+
+    const quizQuestions = mode === 'easy'
+        ? questions.filter(q => q.difficulty === 'easy')
+        : questions;
+
     console.log(chalk.green(`\nWelcome ${playerName}!`));
-    console.log(chalk.white(`Answer all ${questions.length} questions.\n`));
+    console.log(chalk.white(`Mode: ${mode === 'easy' ? 'Easy' : 'Normal'}`));
+    console.log(chalk.white(`Answer all ${quizQuestions.length} questions.\n`));
 
     // Score variable
     let score = 0;
 
     // Question loop
-    for (let i = 0; i < questions.length; i++) {
+    for (let i = 0; i < quizQuestions.length; i++) {
 
-        const currentQuestion = questions[i];
+        const currentQuestion = quizQuestions[i];
 
         const userAnswer = await select({
             message: currentQuestion.question,
@@ -81,28 +95,28 @@ async function runQuiz() {
     // Final result comes AFTER the loop.
 
     // Final result
-    const percentage = (score / questions.length) * 100;
+    const percentage = (score / quizQuestions.length) * 100;
 
     console.log(chalk.cyan.bold("\n=============================="));
     console.log(chalk.yellow.bold("         QUIZ RESULT          "));
     console.log(chalk.cyan.bold("================================"));
 
     console.log(chalk.white(`Player: ${playerName}`));
-    console.log(chalk.white(`Score: ${score}/${questions.length}`));
+    console.log(chalk.white(`Score: ${score}/${quizQuestions.length}`));
     console.log(chalk.white(`Percentage: ${percentage}%`));
 
     // Winner announcement
-    if (score >= 8) {
+    if (percentage >= 80) {
 
         console.log(chalk.bgGreen.bold("\n CONGRATULATIONS! YOU ARE THE WINNER!"));
 
-    } else if (score >= 6) {
+    } else if (percentage >= 60) {
 
         console.log(chalk.green.bold("\n Good job! You did well!"));
-    } else if (score >= 4) {
+    } else if (percentage >= 40) {
 
         console.log(chalk.cyan("\n Not bad, keep learning!"));
-    } else if (score >= 2) {
+    } else if (percentage >= 20) {
 
         console.log(chalk.yellow.bold("\n Bad performance"));
     } else {
