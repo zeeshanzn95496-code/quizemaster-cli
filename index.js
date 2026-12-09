@@ -4,6 +4,7 @@
 import chalk from 'chalk';
 import { select, input } from '@inquirer/prompts';
 import { questions } from './questions.js';
+import { normalQuestions } from './normalQuestions.js';
 import figlet from 'figlet';
 import gradient from 'gradient-string';
 import { rainbow } from 'gradient-string';
@@ -49,13 +50,13 @@ async function runQuiz() {
         message: 'Select quiz mode:',
         choices: [
             { name: 'Easy Mode (easy questions only)', value: 'easy' },
-            { name: 'Normal Mode (all questions)', value: 'normal' }
+            { name: 'Normal Mode (10 tougher questions)', value: 'normal' }
         ]
     });
 
     const quizQuestions = mode === 'easy'
         ? questions.filter(q => q.difficulty === 'easy')
-        : questions;
+        : normalQuestions;
 
     console.log(chalk.green(`\nWelcome ${playerName}!`));
     console.log(chalk.white(`Mode: ${mode === 'easy' ? 'Easy' : 'Normal'}`));
