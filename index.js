@@ -1,6 +1,4 @@
 #!/usr/bin/env node
-
-
 import chalk from 'chalk';
 import { select, input } from '@inquirer/prompts';
 import { questions } from './questions.js';
@@ -50,8 +48,8 @@ async function runQuiz() {
     const mode = await select({
         message: 'Select quiz mode:',
         choices: [
-            { name: 'Easy Mode (easy questions only)', value: 'easy' },
-            { name: 'Normal Mode (10 tougher questions)', value: 'normal' },
+            { name: 'Easy Mode (10 easy questions)', value: 'easy' },
+            { name: 'Normal Mode (10 normal questions)', value: 'normal' },
             { name: 'Hard Mode (10 expert questions)', value: 'hard' }
         ]
     });
@@ -62,10 +60,10 @@ if (mode === 'easy') {
     quizQuestions = questions.filter(function(question) {
         return question.difficulty === 'easy';
     });
-} else if (mode === 'hard') {
-    quizQuestions = hardQuestions;
-} else {
+} else if (mode === 'normal') {
     quizQuestions = normalQuestions;
+} else {
+    quizQuestions = hardQuestions;
 }
 
     console.log(chalk.green(`\nWelcome ${playerName}!`));
